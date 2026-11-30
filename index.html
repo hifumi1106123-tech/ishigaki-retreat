@@ -569,6 +569,11 @@
     .scene{ padding:12vh 7vw; }
     .scene h2, .block h2{ line-height:1.7; }
   }
+  /* スマホでボタンの文字が1〜2文字だけ次の行に残らないようにする */
+  @media (max-width:480px){
+    .quicknav-item{ font-size:min(0.76rem,3vw); padding-left:0.25rem; padding-right:0.25rem; letter-spacing:0; }
+    .modal-scroll-link{ font-size:min(0.74rem,3vw); letter-spacing:0; padding-left:0.4rem; padding-right:0.4rem; }
+  }
 </style>
 </head>
 <body>
@@ -1382,5 +1387,6 @@
 
 })();
 </script>
+<script src="jp-wrap.js?v=1"></script>
 </body>
 </html>
